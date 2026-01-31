@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Engineered.</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-text">
+            <h1>Hi, I'm VJK.</h1>
+            <p>I am a Mechatronics Student passionate about robotics, automation, and code.</p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="My Profile Photo">
+        </div>
+    </section>
+
+    <section id="projects" class="projects-container">
+        <h2>My Projects</h2>
+        
+        <div class="project-grid">
+            <div class="card">
+                <h3>Line Follower Robot</h3>
+                <p>An autonomous robot using PID control logic and IR sensors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Smart Home IoT</h3>
+                <p>Automated lighting system using Arduino and ESP8266.</p>
+            </div>
+
+            <div class="card">
+                <h3>This Website</h3>
+                <p>My first full-stack deployment using HTML, CSS, and Netlify.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Connect with me:</p>
+        <a href="mailto:your@email.com">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

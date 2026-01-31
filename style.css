@@ -1,0 +1,104 @@
+/* General Reset - Clean the slate */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* 1. Header Styling */
+header {
+    background-color: #2c3e50; /* Dark Blue */
+    color: white;
+    padding: 20px 50px;
+    display: flex; /* Activate Flexbox */
+    justify-content: space-between; /* Push Logo left, Nav right */
+    align-items: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* 2. Hero Section Styling */
+.hero {
+    display: flex; /* Put text and image side-by-side */
+    justify-content: center;
+    align-items: center;
+    padding: 100px 50px;
+    background-color: white;
+}
+
+.hero-text {
+    flex: 1; /* Take up half the space */
+    padding-right: 50px;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; /* Make it a circle */
+    object-fit: cover; /* Crop perfectly */
+    border: 5px solid #2c3e50;
+}
+
+/* Button Styling */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #e74c3c; /* Red accent */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* 3. Projects Section */
+.projects-container {
+    padding: 50px;
+    text-align: center;
+}
+
+.project-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Space between cards */
+    flex-wrap: wrap; /* Allow cards to drop to next line on small screens */
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* 4. Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #e74c3c;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Dark Mode Class */
+.dark-mode {
+    background-color: #1a1a1a;
+    color: white;
+}
+/* This makes sure the project cards also turn dark */
+.dark-mode .card {
+    background-color: #333;
+    color: white;
+}
